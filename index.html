@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Transition & Animation Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Image Transition & Animation Showcase</h1>
+
+  <div id="imageContainer">
+    <img src="images/cup.png" alt="Coffee Cup" class="animatedImage active" data-description="A warm cup of coffee — smooth slide-in, rotation when clicked and blur fade-out animation.">
+    <img src="images/butter (3).jpg" alt="Butter" class="animatedImage" data-description="Soft butter on toast — ease-in rotation when clicked  and shadow depth effect.">
+    <img src="images/exp.jpg" alt="Experiment" class="animatedImage" data-description="Creative experiment — blending motion, rotation when clicked, and fade transitions.">
+
+    <!-- Navigation Arrows -->
+    <div id="prevBtn" class="navBtn">&lt;</div>
+    <div id="nextBtn" class="navBtn">&gt;</div>
+  </div>
+
+  <div id="description" class="hidden">
+    <p id="descText">A warm cup of coffee — smooth slide-in and blur fade-out animation.</p>
+  </div>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
